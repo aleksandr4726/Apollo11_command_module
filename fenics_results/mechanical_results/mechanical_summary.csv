@@ -1,0 +1,18 @@
+quantity,value,unit
+Young modulus E,70000000000.0,Pa
+Poisson ratio nu,0.33,-
+yield stress,250000000.0,Pa
+air density rho,0.000355,kg/m^3
+velocity v,11200.0,m/s
+dynamic viscosity eta,1.46e-05,Pa*s
+characteristic length L,2.3,m
+drag coefficient Cx,0.5,-
+Reynolds number,626356.1643835616,-
+pressure,11132.800000000001,Pa
+min displacement magnitude,0.0,m
+max displacement magnitude,0.0004585696639919799,m
+min strain norm,0.0,-
+max strain norm,7.659472564092633e-05,-
+min von Mises stress,0.0,Pa
+max von Mises stress,4943847.397363207,Pa
+safety factor,50.5679038825788,-
